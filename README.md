@@ -56,6 +56,55 @@ solutions.
 
 ---
 
+## 🚀 Featured AI Engineering Projects
+
+### 01. End-to-End LLMOps Lifecycle
+
+[![View Project](https://img.shields.io/badge/GitHub-View_Project-181717?style=for-the-badge&logo=github)](https://github.com/abhijit-hazarika/llmops-lifecycle)
+
+An end-to-end Generative AI engineering project demonstrating
+the implementation, deployment, monitoring and performance
+evaluation of a Large Language Model application.
+
+**Key Engineering Highlights**
+
+- LLM inference using Qwen2.5 and Hugging Face Transformers.
+- REST API development using FastAPI.
+- Interactive application development using Gradio.
+- Containerized deployment using Docker.
+- LLM observability using Weights & Biases.
+- Token consumption and inference latency monitoring.
+- Concurrent load testing and performance benchmarking.
+- User feedback collection and responsible AI evaluation.
+
+**Performance Highlights**
+
+| Metric | Result |
+|---|---:|
+| Concurrent Users Tested | 5 |
+| Successful Requests (5-user test) | 15/15 |
+| Request Success Rate (5-user test) | 100% |
+| Average Single-User Latency | 6.73 seconds |
+| Average 5-User Latency | 36.19 seconds |
+| Failed Requests (5-user test) | 0 |
+
+*Results are based on local prototype testing.*
+
+**Technology Stack**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square)
+![Gradio](https://img.shields.io/badge/Gradio-FF7C00?style=flat-square)
+![Weights & Biases](https://img.shields.io/badge/Weights_%26_Biases-FFBE00?style=flat-square)
+![LLMOps](https://img.shields.io/badge/LLMOps-8A2BE2?style=flat-square)
+
+[Explore Source Code, Architecture, Application Screenshots
+and Performance Benchmarks](https://github.com/abhijit-hazarika/llmops-lifecycle)
+
+---
+
 ## 🎓 Certifications & Education
 
 ![PMP](https://img.shields.io/badge/PMP®-PMI-7B2CBF?style=for-the-badge)
