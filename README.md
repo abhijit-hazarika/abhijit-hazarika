@@ -165,7 +165,7 @@ and Performance Benchmarks](https://github.com/abhijit-hazarika/llmops-lifecycle
 
 ## 🚀 Featured Engineering Projects
 
-### 1. End-to-End LLMOps Lifecycle
+### 01. End-to-End LLMOps Lifecycle
 
 An end-to-end LLM application demonstrating model
 deployment, inference, API integration, user interface,
@@ -189,26 +189,54 @@ Hugging Face.
 
 ---
 
-### 2. Agentic AI Content Automation
+### 02. Agentic AI – LinkedIn Content Automation
 
-An AI-powered automation workflow exploring multi-agent
-collaboration and automated content generation using
-cloud-hosted services.
+[![View Project](https://img.shields.io/badge/GitHub-View_Project-181717?style=for-the-badge&logo=github)](https://github.com/abhijit-hazarika/agentic-ai-linkedin-automation)
 
-**Technology:** AutoGen, n8n, Python, AWS EC2.
+An Agentic AI-powered content automation platform
+integrating Google Gemini, Python microservices,
+n8n workflow orchestration and AWS EC2.
 
-**Status:** Implemented – Repository publication planned.
+**Key Engineering Highlights**
 
----
+- Multi-agent content generation pipeline.
+- Ideation, drafting and hashtag generation agents.
+- REST API integration using FastAPI.
+- Cloud deployment on AWS EC2 Ubuntu.
+- Confidence-based approval routing.
+- Human-in-the-loop review through Slack.
+- LinkedIn OAuth 2.0 and publishing integration.
+- Configurable dry-run execution.
+- Structured execution logging and auditability.
+- Automated retry mechanisms and exception handling.
 
-### 3. Spring Boot REST API
+**Functional Validation**
 
-A backend application demonstrating REST API development,
-application architecture and service integration.
+| Capability | Result |
+|---|---|
+| AI Content Generation | Successful |
+| LinkedIn OAuth Integration | Successful |
+| Confidence-Based Routing | Validated |
+| Slack Review Notifications | Successful |
+| Execution Logging | Successful |
+| Error Handling and Alerts | Successful |
+| End-to-End Dry Run | Successful |
 
-**Technology:** Java, Spring Boot, Maven, REST APIs.
+*Live publishing was disabled during the recorded
+high-confidence routing test.*
 
-**Status:** Implemented – Repository publication planned.
+**Technology Stack**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=flat-square)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi)
+![AWS](https://img.shields.io/badge/AWS_EC2-FF9900?style=flat-square)
+![Slack](https://img.shields.io/badge/Slack-4A154B?style=flat-square&logo=slack)
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-8A2BE2?style=flat-square)
+
+[Explore Source Code, Architecture, Workflow Exports
+and Implementation Evidence](https://github.com/abhijit-hazarika/agentic-ai-linkedin-automation)
 
 ---
 
